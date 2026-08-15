@@ -1,3 +1,6 @@
+*(Done.)*
+</think>
+
 # dbff
 Compare MySQL tables and rows between databases.
 
@@ -12,7 +15,7 @@ usage: dbff [-h] [--source-host HOST] [--source-port PORT]
             [--blacklist TABLES] [--default-character-set CHARSET_NAME]
             [--log-error FILE] [-O FILE] [-v] [--version]
 
-loris database comparer v1.4.0
+loris database comparer v1.4.4
 
 optional arguments:
   -h, --help            show this help message and exit
